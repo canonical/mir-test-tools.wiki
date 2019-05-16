@@ -1,4 +1,4 @@
-Here's a useful script for testing the mit-test-tools snap:
+Here's a useful script for testing the mit-test-tools snap from an X11 supporting desktop environment:
 
 ```bash
 #! /bin/bash
