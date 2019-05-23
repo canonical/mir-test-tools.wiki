@@ -3,6 +3,11 @@ Here's a useful script for testing the mit-test-tools snap from an X11 supportin
 ```bash
 #! /bin/bash
 
+if [ -x "$(command -v fgconsole)" ]
+then
+  trap "sudo chvt $(sudo fgconsole)" EXIT
+fi
+
 if [ -v DISPLAY ]
 then
   snap run mir-test-tools.basic-test || exit 1
@@ -12,11 +17,6 @@ then
   snap run mir-test-tools.smoke-test || exit 1
   snap run mir-test-tools.stress-test || exit 1
   snap run mir-test-tools.performance-test || exit 1
-fi
-
-if [ -x "$(command -v fgconsole)" ]
-then
-  trap "sudo chvt $(sudo fgconsole)" EXIT
 fi
 
 sudo snap run mir-test-tools.basic-test || exit 1
