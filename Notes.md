@@ -1,4 +1,4 @@
-Here's a useful script for testing the mit-test-tools snap from an X11 supporting desktop environment:
+Here's a useful script for testing the mit-test-tools snap (from an X11 supporting desktop environment it will also test Mir-on-X):
 
 ```bash
 #! /bin/bash
